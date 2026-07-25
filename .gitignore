@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Logs (client and server both write these at runtime)
+logs/
+
+# Seeded credentials store (server), regenerated on first run — never commit
+server/data/users.json
+
+# OS / editor cruft
+.DS_Store
+*.log

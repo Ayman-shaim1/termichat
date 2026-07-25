@@ -1,0 +1,17 @@
+{
+  "name": "termichat-server",
+  "version": "1.0.0",
+  "description": "TermiChat TCP server",
+  "main": "src/index.js",
+  "type": "module",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "termichat-client",
+  "version": "1.0.0",
+  "description": "TermiChat CLI client",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "termichat": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "blessed": "^0.1.81"
+  }
+}

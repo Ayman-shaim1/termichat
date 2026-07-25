@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(ipconfig getifaddr *)",
+      "Bash(node -e \"process.stdin.on\\('data',d=>{const u=JSON.parse\\(d\\);console.log\\(u.map\\(x=>x.username\\)\\)}\\)\")",
+      "Bash(node -e \"process.stdin.on\\('data',d=>console.log\\(JSON.parse\\(d\\).map\\(u=>u.username\\)\\)\\)\")",
+      "Bash(cp /tmp/test_nav.mjs /Users/ayman/Documents/WORKS/termichat/client/test_nav.mjs)",
+      "Bash(node test_nav.mjs)",
+      "Bash(node test_login_nav4.mjs)",
+      "Bash(grep -rn \"\\\\] \\\\${\\\\\"\\\\\\\\$\\\\\"}\" /Users/ayman/Documents/WORKS/termichat/client --include=\"*.js\")",
+      "Bash(chmod +x /Users/ayman/Documents/WORKS/termichat/client/src/index.js)",
+      "Bash(npm link *)"
+    ]
+  }
+}
